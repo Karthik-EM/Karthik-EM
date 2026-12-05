@@ -10,7 +10,7 @@ A random dev on the internet with a love for **backend systems** and **IoT**. <b
 
 ---
 
-### Tech Stack
+### What I Have Worked With
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-151515?style=flat-square&logo=python" alt="Python" />
