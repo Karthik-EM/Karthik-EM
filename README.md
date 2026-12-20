@@ -4,9 +4,9 @@ A random dev on the internet with a love for **backend systems** and **IoT**. <b
 
 
 ### Connect
-[![Website](https://img.shields.io/badge/Portfolio-151515?style=flat-square&logo=googlechrome&logoColor=white)](https://karthik-em.github.io/WEBSITE/)
+[![Website](https://img.shields.io/badge/Portfolio-151515?style=flat-square&logo=googlechrome&logoColor=white)](https://iamkarthik.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-151515?style=flat-square&logo=gmail&logoColor=white)](mailto:karthikemmail@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-151515?style=flat-square&logo=github&logoColor=white)](https://iamkarthik.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-151515?style=flat-square&logo=github&logoColor=white)](https://github.com/Karthik-EM)
 
 ---
 
